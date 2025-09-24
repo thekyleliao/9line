@@ -90,19 +90,8 @@ export default function Home() {
             <li>Generate a new scenario using the form below</li>
             <li>Write down your 9-line medevac request</li>
             <li>Compare your version with the AI-generated one</li>
-            <li>Call +1 (646) 680-0895 and follow this format:
-              <ul className="list-disc list-inside ml-6 mt-2 space-y-1 text-green-700">
-                <li>"Boiler 6, this is Boiler 1, how copy, over"</li>
-                <li>Wait for response</li>
-                <li>"Line 1, [your line 1], break"</li>
-                <li>"Line 2, [your line 2], break"</li>
-                <li>Continue through all 9 lines</li>
-                <li>End with "over"</li>
-                <li>After conversation, end with "over and out"</li>
-              </ul>
-            </li>
+    
             <li>Target time: Complete the initial call-up in under 25 seconds</li>
-            <li>The AI will engage in conversation and provide feedback on your performance</li>
           </ol>
         </div>
 
